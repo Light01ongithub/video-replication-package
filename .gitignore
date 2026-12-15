@@ -1,0 +1,19 @@
+# Local productions and reference media
+/projects/
+/beavers*/
+/demo_video*/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.gif
+*.wav
+*.mp3
+frames/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
